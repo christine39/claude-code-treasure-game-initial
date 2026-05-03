@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx vite *)",
+      "Bash(./node_modules/.bin/vite)",
+      "Bash(npm install *)",
+      "Bash(pkill -f vite)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(node server/index.js)",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/register -H \"Content-Type: application/json\" -d \"{\\\\\"email\\\\\":\\\\\"test@example.com\\\\\",\\\\\"password\\\\\":\\\\\"secret123\\\\\"}\")",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/login -H \"Content-Type: application/json\" -d \"{\\\\\"email\\\\\":\\\\\"test@example.com\\\\\",\\\\\"password\\\\\":\\\\\"secret123\\\\\"}\")",
+      "Bash(npx tsc *)",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "Bash(curl -s http://localhost:3001/api/scores -H \"Authorization: Bearer bad\")",
+      "Bash(curl -s http://localhost:3001/api/auth/login -X POST -H \"Content-Type: application/json\" -d \"{\\\\\"email\\\\\":\\\\\"x\\\\\",\\\\\"password\\\\\":\\\\\"y\\\\\"}\")",
+      "Bash(curl *)",
+      "Bash(vercel *)",
+      "Bash(gh auth *)",
+      "PowerShell(gh *)",
+      "PowerShell(winget *)",
+      "PowerShell(gh auth *)",
+      "Bash(gh --version)",
+      "Bash(git --version)"
+    ]
+  }
+}
